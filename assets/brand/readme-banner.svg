@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="702" height="256" viewBox="0 0 702 256">
+  <title>微光 CodeGlow — Learn · Connect · Grow</title>
+  <style>
+    text { fill: #191d20 }
+    .subtitle { fill: #696d71 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #f0f6fc }
+      .subtitle { fill: #b1bac4 }
+    }
+  </style>
+  <g transform="translate(303 16) scale(.5)">
+  <rect width="192" height="192" rx="32" fill="#111827"/>
+  <path d="M96 39 144 96 96 147 48 96Z" fill="none" stroke="#7098cf" stroke-width="2.6"/>
+  <path fill="#f6cf83" d="M96 51Q102 89 140 96Q102 103 96 140Q90 103 52 96Q90 89 96 51Z"/>
+  <g fill="#aac5ea">
+    <circle cx="96" cy="39" r="5.8"/>
+    <circle cx="144" cy="96" r="5.8"/>
+    <circle cx="96" cy="147" r="5.8"/>
+    <circle cx="48" cy="96" r="5.8"/>
+  </g>
+  </g>
+  <g text-anchor="middle" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="351" y="155" font-size="36" font-weight="700">微光 CodeGlow</text>
+    <text x="351" y="184" font-size="13" class="subtitle">LEARN · CONNECT · GROW</text>
+    <text x="351" y="217" font-size="20" font-weight="700">让每一点积累，照亮前行的路。</text>
+    <text x="351" y="244" font-size="13" class="subtitle">Every little step lights the way forward.</text>
+  </g>
+</svg>
