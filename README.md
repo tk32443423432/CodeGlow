@@ -220,7 +220,7 @@ Copyright © 2026 CodeGlow.
 
 CodeGlow 的品牌名称、Logo、网站应用程序源代码不属于上述内容授权范围。
 
-许可协议：https://creativecommons.org/licenses/by-nc-sa/4.0/
+[许可协议全文（LICENSE）](./LICENSE) · [Creative Commons 官方说明](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 ---
 
