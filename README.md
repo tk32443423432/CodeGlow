@@ -163,3 +163,19 @@ CodeGlow 的网站应用程序源代码不属于本公开仓库的授权范围�
 让每一点积累，照亮前行的路。
 
 Knowledge is light. Growth is a journey.
+
+## 版权与内容授权
+
+Copyright © 2026 CodeGlow.
+
+除另有说明外，本仓库中的原创技术文章、学习笔记及项目文档均采用 CC BY-NC-SA 4.0 国际许可协议进行授权。
+
+转载、引用及修改时，请注明作者、原文出处、许可协议，并说明是否进行了修改。
+
+未经另行授权，不得将本许可覆盖的内容用于商业性目的。
+
+第三方引用内容遵循其原有版权及许可协议。
+
+CodeGlow 的品牌名称、Logo、网站应用程序源代码不属于上述内容授权范围。
+
+许可协议：https://creativecommons.org/licenses/by-nc-sa/4.0/
