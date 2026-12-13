@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+
+# Editor settings
+.vscode/
+.idea/
+.obsidian/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local private notes
+private/
+drafts/
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
