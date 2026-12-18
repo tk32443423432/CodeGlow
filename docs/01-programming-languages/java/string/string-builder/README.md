@@ -1,3 +1,11 @@
+​---
+title: Java StringBuilder 底层原理与实现
+summary: 理解 StringBuilder 的可变字符串机制，并通过代码实验掌握字符串拼接与动态扩容的原理。
+tags:
+  - Java
+  - StringBuilder
+​---
+
 # Java StringBuilder 底层原理与实现
 
 > 理解 StringBuilder 的可变字符串机制，并通过代码实验掌握字符串拼接与动态扩容的原理。
