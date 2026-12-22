@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Status-Developing-af894b" alt="Status: Developing">
 </p>
 <p align="center">
-  <a href="https://github.com/tk32443423432/CodeGlow.git">官方网站</a> ·
+  <a href="https://tkboke.com">官方网站</a> ·
   <a href="#knowledge">知识目录</a> ·
   <a href="#roadmap">发展路线</a> ·
   <a href="#author">关于作者</a>
