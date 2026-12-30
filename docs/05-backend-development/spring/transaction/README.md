@@ -122,9 +122,7 @@ public Long createPost(PostCreateRequest request, Long authorId) { ... }
 
 ### 3. 常见问题与错误分析
 
-八大失效场景，每条三行：现象/原因/修法。
-
-①同类自调用 ②方法非 public: 外部方法无法调用非public方法
+①同类自调用 ②方法非 public: Spring Framework 6.0 起，基于类的代理默认也可以对 protected 和包可见方法应用事务。
 
  ③异常被 catch 吞掉: 可能就是异常被catch捕获,没有抛出
 
